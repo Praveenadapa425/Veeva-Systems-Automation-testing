@@ -1,4 +1,4 @@
-package session2;
+package day02;
 
 import io.github.bonigarcia.wdm.WebDriverManager;
 import org.openqa.selenium.By;
