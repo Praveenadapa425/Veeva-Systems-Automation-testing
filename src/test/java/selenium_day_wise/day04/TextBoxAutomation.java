@@ -13,10 +13,10 @@ public class TextBoxAutomation {
         js.executeScript("window.scrollBy(0,200)");
 //      driver.findElement(By.linkText("Text Box")).click();
         driver.findElement(By.className("text")).click();
-        driver.findElement(By.id("userName")).sendKeys("Lalitha");
-        driver.findElement(By.id("userEmail")).sendKeys("Lalitha123@gmail.com");
-        driver.findElement(By.id("currentAddress")).sendKeys("Bhupalapatnam");
-        driver.findElement(By.id("permanentAddress")).sendKeys("Hyderabad");
+        driver.findElement(By.id("userName")).sendKeys("Praveen");
+        driver.findElement(By.id("userEmail")).sendKeys("Praveen@gmail.com");
+        driver.findElement(By.id("currentAddress")).sendKeys("kakinada");
+        driver.findElement(By.id("permanentAddress")).sendKeys("kakinada");
         driver.findElement(By.id("submit")).click();
 
     }
