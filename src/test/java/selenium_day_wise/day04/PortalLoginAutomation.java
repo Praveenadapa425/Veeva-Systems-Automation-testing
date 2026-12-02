@@ -14,8 +14,8 @@ public class PortalLoginAutomation
         driver.findElement(By.linkText("Login")).click();
         JavascriptExecutor js = (JavascriptExecutor) driver;
         js.executeScript("window.scrollBy(0,200)");
-        driver.findElement(By.name("roll_no")).sendKeys("23A91A6108");
-        driver.findElement(By.name("password")).sendKeys("Lalitha@121813");
+        driver.findElement(By.name("roll_no")).sendKeys("23mh1a4901");
+        driver.findElement(By.name("password")).sendKeys("password");
         driver.findElement(By.xpath("//button[@class='edu-btn btn-medium']")).click();
 
         Thread.sleep(5000);
