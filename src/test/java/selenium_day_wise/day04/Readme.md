@@ -308,24 +308,24 @@ driver.findElement(By.className("text")).click();
 **4. Enter username**
 
 ```java
-driver.findElement(By.id("userName")).sendKeys("Lalitha");
+driver.findElement(By.id("userName")).sendKeys("Praveen");
 ```
 
 **5. Enter email**
 
 ```java
 driver.findElement(By.id("userEmail"))
-      .sendKeys("Lalitha123@gmail.com");
+      .sendKeys("Praveen@gmail.com");
 ```
 
 **6. Enter current and permanent addresses**
 
 ```java
 driver.findElement(By.id("currentAddress"))
-      .sendKeys("Bhupalapatnam");
+      .sendKeys("Kakinada");
 
 driver.findElement(By.id("permanentAddress"))
-      .sendKeys("Hyderabad");
+      .sendKeys("Kakinda");
 ```
 
 **7. Submit the form**
