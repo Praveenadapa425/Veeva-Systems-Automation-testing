@@ -1,0 +1,11 @@
+@"
+# IntelliJ IDEA
+.idea/
+**/.idea/
+
+# Windows
+desktop.ini
+
+# Maven
+**/target/
+"@ | Set-Content -Path ".gitignore" -Encoding UTF8
