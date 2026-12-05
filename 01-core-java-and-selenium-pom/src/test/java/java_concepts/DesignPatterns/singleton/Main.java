@@ -10,5 +10,6 @@ public class Main {
         LazyWithDoubleChecked lds = LazyWithDoubleChecked.getInstance();
 
 
+
     }
 }

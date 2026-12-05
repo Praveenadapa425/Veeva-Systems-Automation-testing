@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Suitetest">
+    <test thread-count="5" name="TestMet">
+        <classes>
+            <class name="newone.Priority"/>
+
+        </classes>
+    </test>
+</suite>
