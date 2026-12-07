@@ -4,6 +4,7 @@
    <test name="sample test">
        <classes>
            <class name="Test.FirstTest"></class>
+           <class name="Test.PriorityTest"></class>
        </classes>
    </test>
 </suite>
