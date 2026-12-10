@@ -9,9 +9,9 @@ import org.testng.annotations.Test;
 public class LoginPageTest extends BaseTest{
 
     @Test(dataProvider = "loginData")
-    public void logIn(){
+    public void logIn(String username , String password){
         LoginPage loginPage = new LoginPage(driver);
-        loginPage.login("standard_user","secret_sauce");
+        loginPage.login(username,password);
         String ExpectedUrl = "https://www.saucedemo.com/inventory.html";
         String currentUrl = driver.getCurrentUrl();
         System.out.println(currentUrl);
