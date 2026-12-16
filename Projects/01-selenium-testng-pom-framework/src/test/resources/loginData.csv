@@ -1,0 +1,21 @@
+username,password,expectedResult
+standard_user,secret_sauce,SUCCESS
+problem_user,secret_sauce,SUCCESS
+visual_user,secret_sauce,SUCCESS
+locked_out_user,secret_sauce,"Epic sadface: Sorry, this user has been locked out."
+,,Epic sadface: Username is required
+,secret_sauce,Epic sadface: Username is required
+standard_user,,Epic sadface: Password is required
+invalid_user,wrong_pass,Epic sadface: Username and password do not match any user in this service
+standard_user,wrong_pass,Epic sadface: Username and password do not match any user in this service
+invalid_user,secret_sauce,Epic sadface: Username and password do not match any user in this service
+STANDARD_USER,secret_sauce,Epic sadface: Username and password do not match any user in this service
+standard_user,SECRET_SAUCE,Epic sadface: Username and password do not match any user in this service
+ standard_user,secret_sauce,Epic sadface: Username and password do not match any user in this service
+standard_user ,secret_sauce,Epic sadface: Username and password do not match any user in this service
+   ,   ,Epic sadface: Username and password do not match any user in this service
+' OR '1'='1,secret_sauce,Epic sadface: Username and password do not match any user in this service
+<script>alert(1)</script>,secret_sauce,Epic sadface: Username and password do not match any user in this service
+../../../etc/passwd,secret_sauce,Epic sadface: Username and password do not match any user in this service
+user_aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa,secret_sauce,Epic sadface: Username and password do not match any user in this service
+üser_ñame,pässwörd,Epic sadface: Username and password do not match any user in this service
