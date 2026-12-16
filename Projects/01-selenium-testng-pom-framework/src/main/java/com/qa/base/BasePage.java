@@ -12,8 +12,8 @@ import java.time.Duration;
 
 public class BasePage {
 
-    WebDriver driver;
-    WebDriverWait wait;
+    protected static WebDriver driver;
+    protected WebDriverWait wait;
 
     public BasePage(WebDriver driver){
         this.driver = driver;
@@ -38,6 +38,11 @@ public class BasePage {
     public String getText(By locator){
         WebElement element = waitForElementVisible(locator);
         return element.getText();
+    }
+
+    public boolean clickable(By locator){
+        WebElement element = waitForElementVisible(locator);
+        return element.isEnabled();
     }
 
 
