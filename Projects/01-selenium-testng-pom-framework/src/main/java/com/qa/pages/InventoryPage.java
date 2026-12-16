@@ -6,7 +6,6 @@ import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 
 import java.util.List;
-import java.util.Locale;
 
 public class InventoryPage extends BasePage {
 
@@ -18,12 +17,13 @@ public class InventoryPage extends BasePage {
     private final By resetAppStore = By.id("reset_sidebar_link");
     private final By addToCartButtons = By.cssSelector("button[id^='add-to-cart']");
     private final By shoppingCartBadge = By.className("shopping_cart_badge");
+    private final By inventoryItems = By.xpath( "//div[@class=\"inventory_item_name\"]");
 
     public InventoryPage(WebDriver driver){
         super(driver);
     }
 
-    public void addCart(String itemName){
+    public void addToCart(String itemName){
         By buttonLocator = By.id("add-to-cart-"+itemName.toLowerCase().replace(" ","-"));
         click(buttonLocator);
     }
@@ -42,6 +42,11 @@ public class InventoryPage extends BasePage {
     public void  setLogout(){
         openMenu();
         click(logout);
+    }
+
+    public int getItemsCount(){
+        List<WebElement> inventoryList = driver.findElements(inventoryItems);
+        return inventoryList.size();
     }
 
     public void removeItem(String itemName){

@@ -7,24 +7,29 @@ import org.openqa.selenium.WebDriver;
 public class LoginPage extends BasePage {
 
 
-    protected LoginPage(WebDriver driver){
+    public LoginPage(WebDriver driver){
         super(driver);
     }
 
     private final By usernameInput = By.id("user-name");
     private final By passwordInput = By.id("password");
-    private final By loginButton = By.id("login-button");
+    public final By loginButton = By.id("login-button");
+    private final By error = By.cssSelector("[data-test=\"error\"]");
 
 
-    public void enterUsername(String name){
+    private void enterUsername(String name){
         sendText(usernameInput , name);
     }
-    public void enterPassword(String password){
+    private void enterPassword(String password){
         sendText(passwordInput , password);
     }
 
-    public void clickLogin(){
+    private void clickLogin(){
         click(loginButton);
+    }
+
+    public String getError(){
+        return getText(error);
     }
 
     public InventoryPage login(String username , String password){
