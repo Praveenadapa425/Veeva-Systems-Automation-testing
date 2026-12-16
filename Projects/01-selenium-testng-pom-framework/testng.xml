@@ -4,7 +4,11 @@
     <test verbose="2" preserve-order="true"
           name="C:/Users/parve/Downloads/Veeva Systems/Projects/01-selenium-testng-pom-framework/pom.xml">
         <classes>
-            <class name="com.qa.tests.LoginPageTest"></class>
+            <class name="com.qa.tests.LoginPageTest">
+<!--                <methods>-->
+<!--                    <include name="loginButton"/>-->
+<!--                </methods>-->
+            </class>
         </classes>
     </test>
 </suite>
